@@ -1,0 +1,12 @@
+# Ekstra paket kullanılmadığı için flutter_lints yerine varsayılan analiz kuralları kullanılır.
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
+  language:
+    strict-casts: false
